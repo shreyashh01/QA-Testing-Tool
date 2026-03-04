@@ -7,9 +7,9 @@ const Settings = lazy(() => import('./pages/Settings'));
 
 function App() {
   return (
-    <div className="h-screen w-full flex flex-col bg-slate-950 text-slate-200 font-sans selection:bg-blue-500/30 overflow-hidden">
+    <div className="min-h-screen w-full flex flex-col bg-slate-950 text-slate-200 font-sans selection:bg-blue-500/30 overflow-x-hidden">
       <Navbar />
-      <main className="flex-1 flex flex-col min-h-0 overflow-hidden w-full relative">
+      <main className="flex-1 flex flex-col min-h-0 overflow-y-auto overflow-x-hidden w-full relative">
         <Suspense
           fallback={
             <div className="flex-1 flex items-center justify-center text-slate-500 text-sm">

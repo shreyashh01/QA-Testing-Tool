@@ -112,10 +112,10 @@ export default function Settings() {
   };
 
   return (
-    <div className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 animate-in fade-in slide-in-from-bottom-8 duration-700 pb-20">
-      <div className="mb-8">
+    <div className="max-w-7xl mx-auto py-6 sm:py-12 px-3 sm:px-6 lg:px-8 animate-in fade-in slide-in-from-bottom-8 duration-700 pb-8">
+      <div className="mb-6 sm:mb-8">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <h1 className="text-4xl font-extrabold text-white tracking-tight">Projects</h1>
+          <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">Projects</h1>
           {!editingProject && (
             <button
               onClick={handleCreateNew}
@@ -164,7 +164,7 @@ export default function Settings() {
           </div>
         </div>
       ) : (
-        <div className="bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl p-8 overflow-y-auto max-h-[75vh] mb-12">
+        <div className="bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl p-4 sm:p-8 overflow-y-auto max-h-[80vh] mb-8" style={{ WebkitOverflowScrolling: 'touch' }}>
            <div className="flex justify-between items-center mb-6">
              <h2 className="text-2xl font-bold text-white">Edit Project Details</h2>
              <button onClick={() => setEditingProject(null)} className="text-slate-400 hover:text-white px-4 py-2 rounded-lg hover:bg-slate-800 transition-colors font-medium">Cancel</button>
@@ -189,8 +189,8 @@ export default function Settings() {
                 </div>
                 <div className="space-y-3">
                   {editingProject.endpoints.map((ep, idx) => (
-                    <div key={idx} className="flex gap-3">
-                      <span className="flex items-center justify-center bg-slate-800 text-slate-400 px-4 rounded-xl border border-slate-700 text-sm overflow-hidden text-ellipsis whitespace-nowrap max-w-[200px]">{editingProject.baseUrl}</span>
+                    <div key={idx} className="flex flex-col sm:flex-row gap-2 sm:gap-3">
+                      <span className="flex items-center justify-center bg-slate-800 text-slate-400 px-4 py-2 rounded-xl border border-slate-700 text-sm overflow-hidden text-ellipsis whitespace-nowrap sm:max-w-[200px]">{editingProject.baseUrl}</span>
                       <input type="text" value={ep} onChange={e => updateEndpoint(idx, e.target.value)} className="flex-1 px-4 py-2.5 bg-slate-950 border border-slate-700 rounded-xl text-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none font-mono text-sm" placeholder="/login" />
                       {editingProject.endpoints.length > 1 && (
                          <button type="button" onClick={() => removeEndpoint(idx)} className="p-3 text-slate-500 hover:text-red-400 bg-slate-800 hover:bg-slate-700 rounded-xl transition-colors"><Trash2 size={18}/></button>

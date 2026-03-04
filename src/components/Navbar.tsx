@@ -26,14 +26,14 @@ export default function Navbar() {
             </span>
           </div>
           
-          <div className="flex items-center space-x-2">
+          <div className="flex items-center space-x-1 sm:space-x-2">
             <Link to="/" className={getLinkClass('/')}>
               <LayoutDashboard size={18} />
-              <span>Dashboard</span>
+              <span className="hidden sm:inline">Dashboard</span>
             </Link>
             <Link to="/settings" className={getLinkClass('/settings')}>
               <Settings size={18} />
-              <span>Settings / Env</span>
+              <span className="hidden sm:inline">Settings / Env</span>
             </Link>
           </div>
         </div>

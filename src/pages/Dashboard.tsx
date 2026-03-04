@@ -387,12 +387,12 @@ export default function Dashboard() {
   }
 
   return (
-    <div className="w-full flex-1 flex flex-col min-h-0 p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto animate-in fade-in overflow-hidden">
-      <header className="shrink-0 flex flex-col bg-slate-900 border border-slate-800 p-6 rounded-2xl relative z-20 group mb-6">
+    <div className="w-full flex-1 flex flex-col min-h-0 p-3 sm:p-6 lg:p-8 max-w-7xl mx-auto animate-in fade-in overflow-y-auto overflow-x-hidden">
+      <header className="shrink-0 flex flex-col bg-slate-900 border border-slate-800 p-4 sm:p-6 rounded-2xl relative z-20 group mb-4 sm:mb-6">
         <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:bg-blue-500/20 transition-colors duration-700" />
 
         <div className="relative z-10 w-full">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 items-end">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 items-end">
             <div>
               <label className="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Select Project</label>
               <CustomSelect
@@ -466,9 +466,9 @@ export default function Dashboard() {
         </div>
       </header>
 
-      <div className="flex-1 grid grid-cols-1 lg:grid-cols-2 gap-6 min-h-0 pb-4">
+      <div className="flex-1 grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6 min-h-0 pb-4">
         {/* Live Preview */}
-        <div className="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col h-full shadow-2xl relative">
+        <div className="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col min-h-[300px] sm:min-h-[400px] lg:h-full shadow-2xl relative">
           <div className="shrink-0 px-4 py-3 border-b border-slate-800 bg-slate-950/50 flex items-center justify-between z-10 backdrop-blur-md">
             <span className="text-sm font-semibold text-slate-300 flex items-center gap-2">
               <Activity size={16} className="text-blue-400" /> Live Visual Preview
@@ -530,7 +530,7 @@ export default function Dashboard() {
         </div>
 
         {/* Results Panel */}
-        <div className="flex flex-col gap-6 h-full min-h-0">
+        <div className="flex flex-col gap-4 sm:gap-6 min-h-[400px] lg:h-full lg:min-h-0">
           <div className="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden h-full flex flex-col relative">
 
             <div className="shrink-0 px-4 py-3 border-b border-slate-800 bg-slate-950/50 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
@@ -619,7 +619,7 @@ export default function Dashboard() {
               )}
             </div>
 
-            <div className="flex-1 p-6 overflow-y-auto custom-scrollbar relative min-h-0">
+            <div className="flex-1 p-4 sm:p-6 overflow-y-auto custom-scrollbar relative min-h-0" style={{ WebkitOverflowScrolling: 'touch' }}>
               {results && !isTesting && (
                 <div className="mb-8 pt-2">
                   {(() => {
