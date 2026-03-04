@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6"/>
+      <stop offset="100%" style="stop-color:#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="80" ry="80" fill="url(#bg)"/>
+  <!-- Shield -->
+  <path d="M256 80c-60 30-120 40-150 40 0 100 20 200 150 280 130-80 150-180 150-280-30 0-90-10-150-40z" 
+        fill="none" stroke="white" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Magnifying glass circle -->
+  <circle cx="240" cy="240" r="70" fill="none" stroke="white" stroke-width="24"/>
+  <!-- Magnifying glass handle -->
+  <line x1="292" y1="292" x2="360" y2="360" stroke="white" stroke-width="24" stroke-linecap="round"/>
+  <!-- Checkmark inside magnifying glass -->
+  <polyline points="205,240 230,268 275,215" fill="none" stroke="white" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
